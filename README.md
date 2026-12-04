@@ -33,4 +33,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/AtharvKalekarX/LeetCodeSubmissions/tree/master/1201-ugly-number-iii) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/AtharvKalekarX/LeetCodeSubmissions/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/AtharvKalekarX/LeetCodeSubmissions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
