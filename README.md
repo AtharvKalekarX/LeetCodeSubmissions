@@ -50,4 +50,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AtharvKalekarX/LeetCodeSubmissions/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Array
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AtharvKalekarX/LeetCodeSubmissions/tree/master/2097-valid-arrangement-of-pairs) |
+## Depth-First Search
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AtharvKalekarX/LeetCodeSubmissions/tree/master/2097-valid-arrangement-of-pairs) |
+## Graph Theory
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AtharvKalekarX/LeetCodeSubmissions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AtharvKalekarX/LeetCodeSubmissions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AtharvKalekarX/LeetCodeSubmissions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AtharvKalekarX/LeetCodeSubmissions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
